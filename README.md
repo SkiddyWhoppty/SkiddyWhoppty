@@ -5,6 +5,8 @@
 
 I trained in screen design and came to code from there, so I work on both the layout and the frontend behind it.
 
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/ruben-greite)**
+
 <p>
   <a href="#novo"><img src="assets/novo.svg" alt="Novo: staff-room portal for a school" width="49%"></a>
   <a href="https://github.com/SkiddyWhoppty/hakan-atelier"><img src="assets/hakan.svg" alt="HAKAN Atelier: website for a tailoring studio" width="49%"></a>
