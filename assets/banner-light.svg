@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ruben, frontend and web design, Hamburg">
+<rect width="1200" height="300" rx="16" fill="#f6f8fa"/>
+<g fill="none" stroke="#c4ccd4" stroke-width="2"><rect x="790" y="50" width="350" height="200" rx="10"/><path d="M790 82H1140M910 82V250M910 166H1140M1025 166V250"/></g>
+<rect x="926" y="98" width="198" height="52" rx="6" fill="#d9620f"/>
+<g fill="#c4ccd4"><circle cx="808" cy="66" r="4"/><circle cx="824" cy="66" r="4"/><circle cx="840" cy="66" r="4"/><rect x="806" y="100" width="72" height="8" rx="4"/><rect x="806" y="122" width="88" height="8" rx="4"/><rect x="806" y="144" width="56" height="8" rx="4"/></g>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><text x="60" y="142" font-size="80" font-weight="700" letter-spacing="-2" fill="#1f2328">Ruben</text>
+<text x="62" y="192" font-size="28" fill="#1f2328">Frontend &amp; web design</text>
+<text x="62" y="230" font-size="20" fill="#59636e">Hamburg, Germany</text></g>
+</svg>
