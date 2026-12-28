@@ -14,7 +14,7 @@ I trained in screen design and came to code from there, so I work on both the la
 
 ### Novo
 
-A touchscreen app that brings a school's substitution plan, calendar, organisation chart, weekly preview and absences together in one place.
+A touchscreen app that brings a school's substitution plan, calendar, organisation chart, weekly preview and absences together in one place. A paid commission, built and delivered between November 2024 and January 2025.
 
 I set up the first version, built the original dashboard and views, added light and dark mode, and designed the interactive organisation chart. Kianmehr Karimi ([@Kian738](https://github.com/Kian738)) wrote the backend and most of the final codebase.
 
