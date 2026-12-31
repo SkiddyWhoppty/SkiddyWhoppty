@@ -9,9 +9,9 @@ I trained in screen design and came to code from there, so I work on both the la
 
 <p>
   <a href="#novo"><img src="assets/novo.svg" alt="Novo: staff-room portal for a school" width="49%"></a>
-  <a href="https://github.com/SkiddyWhoppty/hakan-atelier"><img src="assets/hakan.svg" alt="HAKAN Atelier: website for a tailoring studio" width="49%"></a>
-  <a href="https://github.com/SkiddyWhoppty/goose-optik"><img src="assets/goose.svg" alt="Goose Optik: brand and website, school project" width="49%"></a>
-  <a href="#findquicker"><img src="assets/findquicker.svg" alt="findQuicker: Linux file search without the syntax" width="49%"></a>
+  <a href="https://github.com/SkiddyWhoppty/hakan-atelier"><img src="assets/hakan.webp" alt="HAKAN Atelier: website concept for a tailoring studio, on a desktop and a phone" width="49%"></a>
+  <a href="https://github.com/SkiddyWhoppty/goose-optik"><img src="assets/goose.webp" alt="Goose Optik: brand and website, final project, on a desktop and a phone" width="49%"></a>
+  <a href="https://github.com/SkiddyWhoppty/findQuicker"><img src="assets/findquicker.webp" alt="findQuicker: Linux file search without the syntax, on a desktop and a phone" width="49%"></a>
 </p>
 
 ### Novo
@@ -24,18 +24,18 @@ I set up the first version, built the original dashboard and views, added light 
 
 ### HAKAN Atelier
 
-A responsive multi-page site for a tailoring studio in Hamburg, with a draggable image slider that also works by touch. No framework.
+A website concept for a tailoring studio in Hamburg, built in 2025 for a school competition at BS17, Hamburg's vocational school for media and communication. The first version was plain HTML, CSS and JavaScript. I rebuilt it in React in 2026.
 
-`HTML` `CSS` `JavaScript` · [see the code](https://github.com/SkiddyWhoppty/hakan-atelier)
+`React` `TypeScript` `Tailwind CSS` `Motion` · [open the website](https://skiddywhoppty.github.io/hakan-atelier/) · [see the code](https://github.com/SkiddyWhoppty/hakan-atelier)
 
 ### Goose Optik
 
-A school project for a fictional optician: logo, icon set, colour and type system, and a responsive website. [@Kian738](https://github.com/Kian738) contributed to the website code.
+My final project at BS17: logo, icon set, colour and type system, and a responsive website for a fictional optician. [@Kian738](https://github.com/Kian738) contributed to the website code.
 
 `Illustrator` `InDesign` `HTML` `CSS` `JavaScript` · [see the code](https://github.com/SkiddyWhoppty/goose-optik)
 
 ### findQuicker
 
-A graphical front end for the Linux `find` command, built during an internship with guidance from my supervisor. I started with shell scripts and Zenity, then rebuilt it as a browser-based app and drew the logo.
+A graphical front end for the Linux `find` command. I built it in 2024 during my internship, which was part of my training at BS17, with guidance from my supervisor. It started as a shell script and became a PHP web app. The website has a Linux desktop where you can try both.
 
-`Shell` `PHP` `HTML` `CSS` `JavaScript` · code not public
+`Bash` `PHP` `React` `TypeScript` · [try it in the browser](https://skiddywhoppty.github.io/findQuicker/) · [see the code](https://github.com/SkiddyWhoppty/findQuicker)
